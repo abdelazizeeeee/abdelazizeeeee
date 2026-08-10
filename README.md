@@ -1,31 +1,25 @@
-<h1 align="center">Hi 👋, I'm Abdelaziz Naija</h1>
-<h3 align="center">A passionate frontend developer from IndiaBackend Developer and AI Engineer building scalable APIs and intelligent systems using Python, DRF, FastAPI, and modern AI tools.</h3>
+## Abdelaziz Naija
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=abdelazizeeeee" alt="abdelazizeeeee" /></a> </p>
+**AI &amp; Backend Engineer** &middot; Tunisia &middot; open to relocation and remote
 
-- 🔭 I’m currently working on **SEO Intelligence Platform – A scalable Semrush-style tool with scraping, proxy rotation, and analytics**
+3+ years shipping production systems in Python, Django REST Framework and FastAPI.
+I build RAG pipelines, agentic LLM workflows and the backend services around them,
+with a focus on latency, reliability and token cost.
 
-- 🌱 I’m currently learning **Kubernetes, Advanced Prompt Engineering, and RAG Stack Optimization with LangChain**
+**[Portfolio](https://abdelaziznaija.netlify.app)** &middot;
+[Résumé](https://abdelaziznaija.netlify.app/Abdelaziz_Naija_Resume.pdf) &middot;
+[LinkedIn](https://linkedin.com/in/abdelaziz-naija) &middot;
+[abdelaziz.naija.tech@gmail.com](mailto:abdelaziz.naija.tech@gmail.com)
 
-- 👯 I’m looking to collaborate on **AI-Powered Multi-Agent Chatbot – Intelligent assistant with LLMs, routing, RAG, and FastAPI backend**
+### Selected repositories
 
-- 💬 Ask me about **Python, Django Rest Framework, FastAPI, AI/NLP, LLMs, and LangChain**
+- **[CV-OCR-2k25](https://github.com/abdelazizeeeee/CV-OCR-2k25)** — resume parser API that extracts structured data from CV PDFs and matches candidates to job descriptions. FastAPI, MongoDB, Docker.
+- **[MessageraBot](https://github.com/abdelazizeeeee/MessageraBot)** — Arabic RAG service that retrieves the best-matching context and streams the answer over SSE.
+- **[Detection-2K25](https://github.com/abdelazizeeeee/Detection-2K25)** — Video Presence API running YOLO over video and image uploads, containerised and deployed.
+- **[LocalDeepSite](https://github.com/abdelazizeeeee/LocalDeepSite)** — browser coding platform powered by DeepSeek.
 
-- 📫 How to reach me **azizaichat@gmail.com**
+### Working with
 
-- ⚡ Fun fact **I Think i m funny**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/abdelazize naija" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="abdelazize naija" height="30" width="40" /></a>
-<a href="https://kaggle.com/abdelazize naija" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="abdelazize naija" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=abdelazizeeeee&show_icons=true&locale=en&layout=compact" alt="abdelazizeeeee" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=abdelazizeeeee&show_icons=true&locale=en" alt="abdelazizeeeee" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=abdelazizeeeee&" alt="abdelazizeeeee" /></p>
+`Python` `Django REST Framework` `FastAPI` `LangChain` `LangGraph` `RAG`
+`Weaviate` `FAISS` `PostgreSQL` `MongoDB` `Redis` `Celery`
+`YOLO` `OpenCV` `Docker` `Kubernetes` `Linux`
