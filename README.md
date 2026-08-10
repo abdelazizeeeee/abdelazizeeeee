@@ -13,10 +13,10 @@ with a focus on latency, reliability and token cost.
 
 ### Selected repositories
 
-- **[CV-OCR-2k25](https://github.com/abdelazizeeeee/CV-OCR-2k25)** — resume parser API that extracts structured data from CV PDFs and matches candidates to job descriptions. FastAPI, MongoDB, Docker.
-- **[MessageraBot](https://github.com/abdelazizeeeee/MessageraBot)** — Arabic RAG service that retrieves the best-matching context and streams the answer over SSE.
-- **[Detection-2K25](https://github.com/abdelazizeeeee/Detection-2K25)** — Video Presence API running YOLO over video and image uploads, containerised and deployed.
-- **[LocalDeepSite](https://github.com/abdelazizeeeee/LocalDeepSite)** — browser coding platform powered by DeepSeek.
+- **[CV-OCR-2k25](https://github.com/abdelazizeeeee/CV-OCR-2k25)**: resume parser API that extracts structured data from CV PDFs and matches candidates to job descriptions. FastAPI, MongoDB, Docker.
+- **[MessageraBot](https://github.com/abdelazizeeeee/MessageraBot)**: Arabic RAG service that retrieves the best-matching context and streams the answer over SSE.
+- **[Detection-2K25](https://github.com/abdelazizeeeee/Detection-2K25)**: Video Presence API running YOLO over video and image uploads, containerised and deployed.
+- **[LocalDeepSite](https://github.com/abdelazizeeeee/LocalDeepSite)**: browser coding platform powered by DeepSeek.
 
 ### Working with
 
