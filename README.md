@@ -1,13 +1,12 @@
 ## Abdelaziz Naija
 
-**AI &amp; Backend Engineer** &middot; Tunisia &middot; open to relocation and remote
+**AI &amp; Data Science** &middot; Tunisia
 
-3+ years shipping production systems in Python, Django REST Framework and FastAPI.
-I build RAG pipelines, agentic LLM workflows and the backend services around them,
-with a focus on latency, reliability and token cost.
+Computer science graduate (Software Engineering and Information Systems) focused on
+machine learning, NLP and retrieval-augmented generation. I build multilingual RAG
+systems, OCR and computer vision models, and Python data pipelines, and I'm preparing
+for a Master's in Data Science.
 
-**[Portfolio](https://abdelaziznaija.netlify.app)** &middot;
-[Résumé](https://abdelaziznaija.netlify.app/Abdelaziz_Naija_Resume.pdf) &middot;
 [LinkedIn](https://linkedin.com/in/abdelaziz-naija) &middot;
 [abdelaziz.naija.tech@gmail.com](mailto:abdelaziz.naija.tech@gmail.com)
 
@@ -20,6 +19,6 @@ with a focus on latency, reliability and token cost.
 
 ### Working with
 
-`Python` `Django REST Framework` `FastAPI` `LangChain` `LangGraph` `RAG`
-`Weaviate` `FAISS` `PostgreSQL` `MongoDB` `Redis` `Celery`
-`YOLO` `OpenCV` `Docker` `Kubernetes` `Linux`
+`Python` `Pandas` `NumPy` `Hugging Face Transformers` `LangChain` `LangGraph`
+`RAG` `Weaviate` `FAISS` `SpaCy` `YOLO` `OpenCV`
+`FastAPI` `PostgreSQL` `MongoDB` `Docker` `Linux`
